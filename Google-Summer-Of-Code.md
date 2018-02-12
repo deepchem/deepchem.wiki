@@ -1,7 +1,6 @@
 <img src="https://developers.google.com/open-source/gsoc/images/gsoc2016-sun-373x373.png" title="Google Summer of Code 2018" alt="Google Summer of Code 2018" align="right"/>
 
-DeepChem is hosting  **[Google Summer of Code 2018](https://developers.google.com/open-source/gsoc/) students** through the Open Chemistry organization! In short (more details below — please read the whole page if you are interested!):
-
+DeepChem is hosting  **[Google Summer of Code 2018](https://developers.google.com/open-source/gsoc/) students** through the Open Chemistry organization!
 * The student will be mentored by at least one experienced DeepChem core developer and also receive support from Google. 
 * The student will contribute code to DeepChem.
 
