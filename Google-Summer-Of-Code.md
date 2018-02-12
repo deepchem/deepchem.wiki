@@ -23,15 +23,36 @@ You are more than welcome to contact us before submitting your application, we w
 
 So if you want to introduce yourself, discuss ideas or your application post on our [gitter](https://gitter.im/deepchem/Lobby)
 
-# Project Ideas 2018
+# Project Ideas
+### Transfer Learning Framework
+Brief explanation: Create easy to use tools for common transfer learning scenarios.
+
+Expected results: ChemNet discusses a powerful model independent transfer learning protocol. We would want to reproduce the results, and be able to apply the transfer learning protocol to arbitrary TensorGraph models. Jupyter notebook tutorials and blog posts will be expected over the course of the summer.
+
+Mentor: [Karl Leswing](https://github.com/lilleswing)
+
+### Data Interfaces
+Brief explanation: Transition deepchem.data.Dataset to tf.data.
+
+Expected results: DeepChem data objects were created before tf.data existed. We need to make our existing Featurizers, Transformers, and Models work over tf.data objects. Jupyter notebook tutorials and blog posts for how to use the new improved interfaces.
+
+Mentor: [Karl Leswing](https://github.com/lilleswing)
+
+### Model Visualization
+Brief explanation: Node Importance Visualizations from Graph Models
+
+Expected results: An argument often used against deep learning methods is that they are not understandable. This project would be to implement visual neural graph fingerprints into DeepChem. Stretch goals would be to implement DeepLift or masking techniques for atom level visualizations.
+
+Mentor: [Karl Leswing](https://github.com/lilleswing)
+
+### Imaging Tools
+Brief explanation: Enable chemical image segmentation and property prediction.
+
+Expected results: We want an implementation of U-Net, and ResNet inside of the DeepChem framework. We want both pre-trained networks on problems of chemical importance and the image data augmentation techniques used to create the models.
+
+Mentor: [Bharath Ramsundar](https://github.com/rbharath)
+
 [Full List of Open Chemistry Project Ideas](http://wiki.openchemistry.org/GSoC_Ideas_2018)
-
-## Available mentors
-
-The following devs have expressed interest in mentoring for GSoC:
-
-- [Karl Leswing](https://github.com/lilleswing)
-- [Bharath Ramsundar](https://github.com/rbharath)
 
 # Am I experienced enough?
 
