@@ -91,7 +91,7 @@ Overall, your application should make us believe that you are capable of complet
    the summer or what you have already done with DeepChem
 - Checkout the source and run the tests from the source code
 - Work through the [tutorials](https://deepchem.io/docs/notebooks/index.html) to understand how DeepChem is being used.
-- Author at least one pull request to DeepChem. For instance, you could
+- Author at least one pull request to DeepChem. For instance, [you could](https://github.com/deepchem/deepchem/issues?q=is%3Aissue+is%3Aopen+label%3A%22Good+First+Contribution%22)
   * fix an easy bug
   * write a new test
   * update our documentation
