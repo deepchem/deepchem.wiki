@@ -34,8 +34,8 @@ The concept is Artificial intelligence as used by Deep Chem .
 
 -- If you want to practice the same , you can use a ready model developed by Deep Chem , in the following hyperlink .
 
+[Click here to check molecular solubility of compound using Deep Chem](https://deepchem.io/docs/notebooks/solubility.html)
 
-### # Click here to check the molecular solubility of any compund using Deep Chem ?
 -- Basic Knowledge Required : Python
 
 -- Deep Chem is basically a python program combined with Artificial Intelligence .
