@@ -7,3 +7,37 @@ Some examples cal already be seen in the following link [(Examples ; Deep Chem)]
 and a researcher can create several chemical and pharmacological parameters using deep chem .
 
 In this wiki , you get an easy understanding on how to use deep chem in drug discovery at lightning speed of deep networks .
+
+***
+Predicting Molecular solubility : With Deep Chem
+--Molecular Solubility is the checking of weather a molecule is soluble in water or any other solvent . It is usually done in chemistry or biological lab , by taking the molecule and try to dissolve it in say water .
+
+--If the molecule does not dissolve in water , then the water is heated to check if the molecule is soluble in hot water .
+
+-- Process is repeated with adding solvents .
+
+-- However , it is time taking and expensive process .
+
+-- The same can be done in other way by using Deep Chem and can be checked in few seconds .
+
+--Moreover , in few seconds , solubility of thousands of compounds can be checked .
+
+The concept is Artificial intelligence as used by Deep Chem .
+
+-- If you want to practice the same , you can use a ready model developed by Deep Chem , in the following hyperlink .
+
+### # Click here to check the molecular solubility of any compund using Deep Chem ?
+-- Basic Knowledge Required : Python
+
+-- Deep Chem is basically a python program combined with Artificial Intelligence .
+
+-- With this way , you can predict any xyz property of a molecule using Deep Chem .
+
+-- If we calculate all the properties of a molecule like Membrane Permeability , Solubility , Toxicity....using Deep Chem , them we can deploy the best molecules in Wet Lab and success possibility ratio of that molecule to be a good drug is far more .
+
+--One of the codes for checking the molecular solubility has already been developed and available in the above web link .
+
+--You can develop similar codes to check other properties or can use the same code , with different dataset to predict the properties like molecular solubility .....
+
+
+***
