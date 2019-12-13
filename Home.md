@@ -55,3 +55,11 @@ The concept is Artificial intelligence as used by Deep Chem .
 Python is a science , newly evolved , that is extensively used in science fields , in various forms . Click below to see the youtube video on python .
 
 https://www.youtube.com/watch?v=kLZuut1fYzQ
+
+***
+
+# Learn Python in 3 hours !
+
+Want to learn python in less than 3 hours and get started , click on the youtube link below !
+
+https://www.youtube.com/watch?v=rfscVS0vtbw
