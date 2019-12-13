@@ -27,3 +27,11 @@ The concept is Artificial intelligence as used by Deep Chem .
 -- With this way , you can predict any xyz property of a molecule using Deep Chem .
 
 -- If we calculate all the properties of a molecule like Membrane Permeability , Solubility , Toxicity....using Deep Chem , them we can deploy the best molecules in Wet Lab and success possibility ratio of that molecule to be a good drug is far more .
+
+--One of the codes for checking the molecular solubility has already been developed and available in the following web link .  
+
+     [ Click here to predict solubility using deep chem ]
+
+(https://deepchem.io/docs/notebooks/solubility.html)
+
+--You can develop similar codes to check other properties or can use the same code , with different dataset to predict the properties like molecular solubility .....
