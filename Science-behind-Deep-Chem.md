@@ -10,6 +10,6 @@ In this wiki , you will find videos and links for this .
 ***
 Python is a science , newly evolved , that is extensively used in science fields , in various forms .
 Click below to see the youtube video on python .
-***
+
 https://www.youtube.com/watch?v=kLZuut1fYzQ
 ***
