@@ -30,8 +30,6 @@ The concept is Artificial intelligence as used by Deep Chem .
 
 --One of the codes for checking the molecular solubility has already been developed and available in the following web link .  
 
-     [ Click here to predict solubility using deep chem ]
-
-(https://deepchem.io/docs/notebooks/solubility.html)
+     [Click here to check Molecular Solubility]((https://deepchem.io/docs/notebooks/solubility.html))
 
 --You can develop similar codes to check other properties or can use the same code , with different dataset to predict the properties like molecular solubility .....
